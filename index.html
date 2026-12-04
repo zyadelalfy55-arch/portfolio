@@ -294,6 +294,14 @@ hr.div{border:none;border-top:1px solid var(--b1)}
 .pc-tag{font-family:var(--fcode);font-size:.56rem;background:var(--panel);color:var(--t3);padding:.15rem .45rem;border-radius:3px;border:1px solid var(--b1)}
 .pc-link{font-family:var(--fcode);font-size:.6rem;color:var(--a);transition:color .2s}
 .pc-link:hover{color:var(--a2)}
+.pc-shots{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.7rem .9rem;border-bottom:1px solid var(--b1);background:var(--bg2)}
+.pc-shots.mix{grid-template-columns:2fr 1fr}
+.pc-shots img{width:100%;height:170px;object-fit:cover;object-position:top center;display:block;background:var(--panel);cursor:zoom-in;border-radius:6px;border:1px solid var(--b1)}
+.pc-shots.mix img:last-child{object-fit:contain;object-position:center}
+.pc-feat{margin:0 0 .75rem;padding-left:1rem;font-size:.7rem;color:var(--t2);line-height:1.6}
+.pc-note{font-family:var(--fcode);font-size:.58rem;color:var(--t3);line-height:1.5}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:9999;padding:1.5rem;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px}
 
 /* CONTACT */
 .ct-card{background:var(--bg2);border:1px solid var(--b1);border-radius:10px;overflow:hidden;max-width:620px;margin:0 auto}
@@ -817,19 +825,23 @@ body{padding-bottom:22px}
         </div>
         <div class="pc sr" style="transition-delay:.21s">
           <div class="pc-top"><div class="pc-top-dots"><div class="pc-td"></div><div class="pc-td"></div><div class="pc-td"></div></div><div class="pc-fn">sitepop/core.js</div></div>
-          <div class="pc-body"><div class="pc-name">SitePop <span class="pc-bdg">In development</span></div><div class="pc-desc">Drag-and-drop website builder for small shop owners. Arabic and English, dark mode, product pages with filters, cart and WhatsApp checkout. Exports a static site.</div><div class="pc-tags"><span class="pc-tag">JavaScript</span><span class="pc-tag">Node.js</span><span class="pc-tag">HTML/CSS</span></div><a href="https://github.com/zyadelalfy55-arch/sitepop" class="pc-link" target="_blank">&#x238B; Source Code</a></div>
+          <div class="pc-shots"><img src="assets/projects/sitepop-editor.jpg" alt="SitePop screenshot" loading="lazy"><img src="assets/projects/sitepop-picker.jpg" alt="SitePop screenshot 2" loading="lazy"></div>
+          <div class="pc-body"><div class="pc-name">SitePop <span class="pc-bdg">In development</span></div><div class="pc-desc">Drag-and-drop website builder for small shop owners. Pick a template, edit parts on the page, preview on mobile and export a static site.</div><ul class="pc-feat"><li>Arabic and English, right-to-left layout, dark mode</li><li>Product pages with filters, cart and WhatsApp checkout</li><li>Desktop and mobile preview while editing</li></ul><div class="pc-tags"><span class="pc-tag">JavaScript</span><span class="pc-tag">Node.js</span><span class="pc-tag">HTML/CSS</span></div><div class="pc-note">Prototype v10. Tested in desktop Chrome and emulated mobile. Source code is private.</div></div>
         </div>
         <div class="pc sr" style="transition-delay:.28s">
           <div class="pc-top"><div class="pc-top-dots"><div class="pc-td"></div><div class="pc-td"></div><div class="pc-td"></div></div><div class="pc-fn">minhaj/server.js</div></div>
-          <div class="pc-body"><div class="pc-name">Minhaj <span class="pc-bdg">In development</span></div><div class="pc-desc">Video-course platform for a teacher or small academy. Free and paid courses, admin payment review, offers, installable PWA, Arabic and English.</div><div class="pc-tags"><span class="pc-tag">Node.js</span><span class="pc-tag">SQLite</span><span class="pc-tag">PWA</span></div><a href="https://github.com/zyadelalfy55-arch/minhaj" class="pc-link" target="_blank">&#x238B; Source Code</a></div>
+          <div class="pc-shots"><img src="assets/projects/minhaj-home.jpg" alt="Minhaj screenshot" loading="lazy"><img src="assets/projects/minhaj-admin.jpg" alt="Minhaj screenshot 2" loading="lazy"></div>
+          <div class="pc-body"><div class="pc-name">Minhaj <span class="pc-bdg">In development</span></div><div class="pc-desc">Video-course platform for a teacher or small academy, with an admin dashboard and student accounts.</div><ul class="pc-feat"><li>Admin, instructor and student roles</li><li>Free preview lesson, paid courses, per-episode purchase</li><li>Payment by transfer (Vodafone Cash / InstaPay) reviewed by the admin</li><li>Installable PWA, Arabic and English, dark and light mode</li></ul><div class="pc-tags"><span class="pc-tag">Node.js</span><span class="pc-tag">SQLite</span><span class="pc-tag">PWA</span></div><div class="pc-note">Prototype v5. Screenshots use demo data. Source code is private.</div></div>
         </div>
         <div class="pc sr" style="transition-delay:.35s">
           <div class="pc-top"><div class="pc-top-dots"><div class="pc-td"></div><div class="pc-td"></div><div class="pc-td"></div></div><div class="pc-fn">safer-trips/Code.gs</div></div>
-          <div class="pc-body"><div class="pc-name">Safer Trips <span class="pc-bdg">In development</span></div><div class="pc-desc">Microbus trip booking system for a client travel company: seat map, receipt upload, bookings saved to a sheet, and an admin page. Arabic UI.</div><div class="pc-tags"><span class="pc-tag">Apps Script</span><span class="pc-tag">Google Sheets</span><span class="pc-tag">JavaScript</span></div><a href="https://github.com/zyadelalfy55-arch/safer-trips" class="pc-link" target="_blank">&#x238B; Source Code</a></div>
+          <div class="pc-shots mix"><img src="assets/projects/safer-admin.jpg" alt="Safer Trips admin screenshot" loading="lazy"><img src="assets/projects/safer-home.jpg" alt="Safer Trips booking screenshot" loading="lazy"></div>
+          <div class="pc-body"><div class="pc-name">Safer Trips <span class="pc-bdg">In development</span></div><div class="pc-desc">Microbus trip booking system built for a client travel company. Runs on Google Apps Script with Google Sheets as the database.</div><ul class="pc-feat"><li>Booking form with trip type, town and seat choice</li><li>Receipt upload and booking status</li><li>Admin page with bookings, prices, towns and trips</li></ul><div class="pc-tags"><span class="pc-tag">Apps Script</span><span class="pc-tag">Google Sheets</span><span class="pc-tag">JavaScript</span></div><div class="pc-note">Client work in development. Screenshots use demo data. Source code is private.</div></div>
         </div>
         <div class="pc sr" style="transition-delay:.42s">
           <div class="pc-top"><div class="pc-top-dots"><div class="pc-td"></div><div class="pc-td"></div><div class="pc-td"></div></div><div class="pc-fn">taqwa-store/app.js</div></div>
-          <div class="pc-body"><div class="pc-name">TAQWA Store <span class="pc-bdg">In development</span></div><div class="pc-desc">One-page clothing store for a client brand: product page with colour and size, cart, and checkout that sends the order on WhatsApp.</div><div class="pc-tags"><span class="pc-tag">HTML</span><span class="pc-tag">CSS</span><span class="pc-tag">JavaScript</span></div><a href="https://github.com/zyadelalfy55-arch/taqwa-store" class="pc-link" target="_blank">&#x238B; Source Code</a></div>
+          <div class="pc-shots mix"><img src="assets/projects/taqwa-home.jpg" alt="TAQWA Store screenshot" loading="lazy"><img src="assets/projects/taqwa-mobile.jpg" alt="TAQWA Store screenshot 2" loading="lazy"></div>
+          <div class="pc-body"><div class="pc-name">TAQWA Store <span class="pc-bdg">In development</span></div><div class="pc-desc">One-page clothing store for a client brand, with product page, colour and size choice, cart and checkout that sends the order on WhatsApp.</div><ul class="pc-feat"><li>Product page with colour and size</li><li>Cart and WhatsApp order message</li><li>Responsive on phone and desktop</li></ul><div class="pc-tags"><span class="pc-tag">HTML</span><span class="pc-tag">CSS</span><span class="pc-tag">JavaScript</span></div><div class="pc-note">Client work in development. Screenshots use demo data. Source code is private.</div></div>
         </div>
       </div>
     </section>
@@ -1265,5 +1277,7 @@ setTimeout(function(){toast("Press \u2318K to open command palette","\u2318",300
 
 })();
 </script>
+<div id="lb"><img alt=""></div>
+<script>(function(){var lb=document.getElementById("lb"),im=lb.querySelector("img");document.querySelectorAll(".pc-shots img").forEach(function(i){i.addEventListener("click",function(){im.src=i.src;lb.classList.add("on")})});lb.addEventListener("click",function(){lb.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")})})();</script>
 </body>
 </html>
